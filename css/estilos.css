@@ -1,0 +1,38 @@
+body{font-family:'Segoe UI',Arial,sans-serif;background:#fdeef4;margin:0;padding:0;}
+header h1{background:#e8b7cd;padding:18px;margin:0;text-align:center;color:white;font-size:24px;border-radius:0 0 12px 12px;}
+.contenedor-principal{display:flex;gap:20px;padding:30px;}
+.tarjeta{flex:1;background:white;border-radius:15px;padding:25px;border:3px solid #f3d1e6;box-shadow:0 5px 10px rgba(0,0,0,0.10);}
+.tarjeta h2{color:#cc8faa;margin-bottom:10px;}
+label{font-weight:bold;color:#c67da1;margin-top:12px;display:block;}
+input,select{width:100%;padding:10px;margin-top:5px;border-radius:10px;border:2px solid #f3d1e6;background:#fff7fb;}
+button{margin-top:20px;width:100%;padding:12px;background:#e6a8c7;color:white;border:none;border-radius:10px;font-size:16px;cursor:pointer;font-weight:bold;}
+button:hover{background:#d595b5;}
+table{width:100%;border-collapse:collapse;margin-top:15px;background:#fffafa;}
+th{background:#e8b7cd;color:white;padding:10px;}
+td{border:1px solid #efd4e4;padding:10px;text-align:center;}
+
+#notificacion{
+    position:fixed;
+    bottom:30px;
+    right:30px;
+    background:#f7c9dd;
+    border:2px solid #ec9fbe;
+    padding:18px 20px;
+    border-radius:12px;
+    color:#7a3d55;
+    font-weight:bold;
+    box-shadow:0 4px 12px rgba(0,0,0,0.15);
+    opacity:0;
+    transform:translateY(20px);
+    transition:all .4s ease;
+    max-width:300px;
+}
+
+.mostrar{
+    opacity:1!important;
+    transform:translateY(0px)!important;
+}
+
+.oculto{
+    display:none;
+}
